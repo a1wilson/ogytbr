@@ -10,7 +10,7 @@
           <resp>TEI Encoder</resp>
         </respStmt>
         <respStmt>
-          <name ref="#a1wilson">Andrew L. Wilson</name>
+          <name ref="#a1wilson">Andrew Lars Wilson</name>
           <resp>Transcription Editor</resp>
           <resp>TEI Encoder</resp>
         </respStmt>
@@ -60,22 +60,22 @@
         <head xml:id="ogytbr-a1b9ni-Hd1e109">Capítulo 3</head>
         <head xml:id="ogytbr-a1b9ni-Hd1e111" type="question-title">De las dos islas de San Juan y Jamaica</head>
         <p xml:id="ogytbr-a1b9ni-d1e114">
-          <lb ed="#S" n="17"/>¶ De las dos yslas de sant Jua
-          <lb ed="#S" n="18"/>an y Jamayca.
+          <lb ed="#S" n="17"/>¶ De las dos yslas de sant
+          Jua<lb ed="#S" n="18" break="no"/>an y Jamayca.
         </p>
         <p xml:id="ogytbr-a1b9ni-d1e121">
           <lb ed="#S" n="19"/>Passaron ala ysla de sant Juan y ala de
-          Ja<lb ed="#S" n="20" break="no"/>mayca (que eran vnas huertas y vnas colme
-          <lb ed="#S" n="21"/>nas) el año de mil y quinientos y nueue los
+          Ja<lb ed="#S" n="20" break="no"/>mayca (que eran vnas huertas y vnas
+          colme<lb ed="#S" n="21" break="no"/>nas) el año de mil y quinientos y nueue los
           <lb ed="#S" n="22"/>españoles: conel fin y proposito que fueron
           <lb ed="#S" n="23"/>ala española. Los quales hizieron y come
           <lb ed="#S" n="24"/>tieron: los grandes ynsultos y peccados suso dichos: y
           <lb ed="#S" n="25"/>añidieron muchas señaladas y grandissimas
           cruelda<lb ed="#S" n="26" break="no"/>des mas: matando y quemando y assando y echando a
           <lb ed="#S" n="27"/>perros brauos: y despues opprimiendo y
-          atormentan<lb ed="#S" n="28" break="no"/>do y vexando enlas minas y enlos otros trabajos / has
-          <lb ed="#S" n="29"/>ta consumir y acabar todos aquellos infelices ynnocen
-          <lb ed="#S" n="30"/>tes: que auia enlas dichas dos yslas mas de seyscientas
+          atormentan<lb ed="#S" n="28" break="no"/>do y vexando enlas minas y enlos otros trabajos /
+          has<lb ed="#S" n="29" break="no"/>ta consumir y acabar todos aquellos infelices
+          ynnocen<lb ed="#S" n="30" break="no"/>tes: que auia enlas dichas dos yslas mas de seyscientas
           <lb ed="#S" n="31"/>mil animas / y creo que mas de vn cuento: y no ay oy en
           <lb ed="#S" n="32"/>cada vna dozientas personas / todas perecidas sin fee
           <lb ed="#S" n="33"/>y sin sacramentos.
